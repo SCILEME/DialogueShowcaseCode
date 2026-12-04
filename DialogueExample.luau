@@ -1,4 +1,4 @@
-local module = {
+local DialogueExample = {
 	Name = "CLC",
 	Text = {
 		"Hey, how are you?",
@@ -10,4 +10,4 @@ local module = {
 	npc = true
 }
 
-return module
+return DialogueExample
